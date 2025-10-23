@@ -2,3 +2,6 @@ Nom : Raphaël
 Étudiant en informatique à l'ESGI
 Passionné par le développement et Git
 Actuellement en train d'apprendre la collaboration avec Git
+
+Compétences : Git, Python, JavaScript
+Objectif 2025 : Maîtriser le travail collaboratif avec Git
